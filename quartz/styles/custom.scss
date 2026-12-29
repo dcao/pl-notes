@@ -1,3 +1,7 @@
 @use "./variables.scss" as *;
 
+.page article li:has(> input[type="checkbox"]:checked) {
+  text-decoration: none;
+}
+
 // put your custom CSS here!
